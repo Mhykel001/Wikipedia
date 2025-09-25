@@ -1,0 +1,175 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101418;
+}
+
+.Wikipedia {
+    /* align-items: center; */
+    margin: 50px 90px;
+}
+
+.header {
+    font-size: 32px;
+    font-weight: 700;
+    /* text-transform: capitalize; */
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: #ffffff;
+}
+
+p{
+    text-align: center;
+    color: #fff;
+}
+
+
+.relative {
+    width: 230px;
+    position: relative;
+    left: 562px;
+    top: 120px;
+}
+
+.head {
+    color: #6da3e7;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.absolute {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    position: absolute;
+    /* font-weight: 700; */
+}
+
+small {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #79756e;
+}
+
+#absolute1 {
+    top: 170px;
+    left: 550px;
+    text-align: center;
+}
+
+#absolute2 {
+    top: 240px;
+    left: 500px;
+    text-align: center;
+}
+
+#absolute3 {
+    top: 320px;
+    left: 480px;
+    text-align: center;
+}
+
+#absolute4 {
+    top: 400px;
+    left: 480px;
+    text-align: center;
+}
+
+#absolute5 {
+    top: 480px;
+    left: 570px;
+    text-align: center;
+}
+
+
+#absolute6 {
+    top: 170px;
+    left: 870px;
+    text-align: center;
+}
+
+#absolute7 {
+    top: 240px;
+    left: 920px;
+    text-align: center;
+}
+
+#absolute8 {
+    top: 320px;
+    left: 930px;
+    text-align: center;
+}
+
+#absolute9 {
+    top: 400px;
+    left: 930px;
+    text-align: center;
+}
+
+#absolute10 {
+    top: 480px;
+    left: 880px;
+    text-align: center;
+}
+
+
+.search {
+    margin-top: 260px;
+    text-align: center;
+}
+
+.search input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    background-color: transparent;
+}
+
+.search button {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background-color: #3366cc;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    color: #fff;
+}
+
+
+.search button:hover {
+    background-color: #254a9f;
+}
+
+
+.lines {
+    display: flex;
+    justify-content: center;
+
+}
+
+.lines hr {
+    width: 70px;
+    display: inline-block;
+    margin: 0 170px;
+    margin-top: 30px;
+    border: 1px solid #88888889;
+    /* margin-left: 250px; */
+
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+}
+.box select {
+    padding: 10px 45px;
+    margin-top: -20px;
+    color: #74a3e8;
+    background-color: transparent;
+    /* text-align: center; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    border-radius: 5px;
+}
